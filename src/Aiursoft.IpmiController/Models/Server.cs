@@ -9,5 +9,5 @@ public class Server
     public string EsxiRootPassword { get; set; } = string.Empty;
     
     public int CurrentFanSpeed { get; set; } = -1;
-    public int Offset { get; set; } = 0;
+    public int Offset { get; set; }
 }
